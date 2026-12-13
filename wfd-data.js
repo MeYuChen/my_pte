@@ -1,8 +1,8 @@
 window.WFD_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-12T10:08:02.587Z",
+  "generatedAt": "2026-12-13T07:58:47.562Z",
   "sourceCount": 5,
-  "candidateCount": 231,
+  "candidateCount": 284,
   "coreItemLimit": 189,
   "itemCount": 189,
   "sources": [
@@ -23,8 +23,8 @@ window.WFD_DATA = {
     },
     {
       "source": "Sumlingo",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 53
     },
     {
       "source": "79Score",
