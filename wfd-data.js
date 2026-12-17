@@ -1,6 +1,6 @@
 window.WFD_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-17T00:57:04.696Z",
+  "generatedAt": "2026-12-17T22:49:27.291Z",
   "sourceCount": 5,
   "candidateCount": 285,
   "coreItemLimit": 189,
