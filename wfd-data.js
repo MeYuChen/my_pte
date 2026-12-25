@@ -1,8 +1,8 @@
 window.WFD_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-24T23:29:05.904Z",
+  "generatedAt": "2026-12-25T23:26:34.953Z",
   "sourceCount": 5,
-  "candidateCount": 237,
+  "candidateCount": 284,
   "coreItemLimit": 189,
   "itemCount": 189,
   "sources": [
@@ -13,8 +13,8 @@ window.WFD_DATA = {
     },
     {
       "source": "GoArno",
-      "ok": false,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 48
     },
     {
       "source": "LanguageAcademy",
@@ -24,7 +24,7 @@ window.WFD_DATA = {
     {
       "source": "Sumlingo",
       "ok": true,
-      "count": 54
+      "count": 53
     },
     {
       "source": "79Score",
@@ -155,6 +155,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0002-1.mp3"
     },
     {
+      "sentence": "A balanced schedule allows time for both study and rest.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "A campus tour is beneficial at the beginning of each term.",
       "sources": [
         "Gurully"
@@ -162,6 +171,24 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0010-1.mp3?_=90"
+    },
+    {
+      "sentence": "A clear business strategy is essential for sustainable growth.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "A list of valid sources must be included in the bibliography.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Access the lecture slides and notes online after the class ends.",
@@ -173,6 +200,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0026.mp3"
     },
     {
+      "sentence": "All assignments must be submitted by the end of the term.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Assignments should be submitted before the specified deadline to avoid penalties.",
       "sources": [
         "Gurully"
@@ -180,6 +216,15 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0016.mp3"
+    },
+    {
+      "sentence": "Attendance at the weekly tutorial is mandatory for all students.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Balancing coursework and a part-time job requires effective time management.",
@@ -200,6 +245,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0015-1.mp3"
     },
     {
+      "sentence": "Business strategies must be flexible to adapt to market changes.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "By collaborating, we can create statues that are both imposing and magnificent.",
       "sources": [
         "Gurully"
@@ -218,6 +272,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0019.mp3"
     },
     {
+      "sentence": "Certain bacteria can survive in extremely high temperatures.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Certain individuals thrive in competitive scenarios, while others favor cooperative endeavors.",
       "sources": [
         "Gurully"
@@ -225,6 +288,24 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0029.mp3"
+    },
+    {
+      "sentence": "Clinical research has improved our understanding of genetic diseases.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Collaboration is a key component of the learning process.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Collaborative projects help students develop teamwork and problem-solving abilities.",
@@ -254,6 +335,42 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0006-1.mp3?_=86"
     },
     {
+      "sentence": "Course materials will be available on the library website.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Critical thinking is an essential part of the undergraduate curriculum.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Customer satisfaction is the primary goal of most businesses.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Decision-making skills are crucial for those in management positions.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Digital systems have simplified borrowing books, making it more accessible today.",
       "sources": [
         "Gurully"
@@ -263,6 +380,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0031.mp3"
     },
     {
+      "sentence": "DNA samples are stored in the laboratory for analysis.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Effective communication is crucial for success in the business world.",
       "sources": [
         "Gurully"
@@ -270,6 +396,24 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0018.mp3?_=98"
+    },
+    {
+      "sentence": "Effective communication is key to resolving conflicts in the workplace.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Electronic devices are not permitted in the examination hall.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Faculty members are consistently accessible and approachable for guidance and counsel.",
@@ -290,6 +434,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0024.mp3"
     },
     {
+      "sentence": "Financial stability is a primary concern for many companies.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Frequently observed attributes tend to interpret the problem in comparable manners.",
       "sources": [
         "Gurully"
@@ -297,6 +450,33 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0020.mp3?_=100"
+    },
+    {
+      "sentence": "Genetic diversity is crucial for the adaptation of species.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Genetic research plays a key role in modern medicine.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Genetic variation is essential for the survival of species.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Houses were built for workers near the factories.",
@@ -380,6 +560,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0037-1.mp3"
     },
     {
+      "sentence": "Motivation is a key factor in employee productivity.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "My technique is to understand the sentence while writing the first letter of each word.",
       "sources": [
         "Gurully"
@@ -405,6 +594,24 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0025.mp3"
+    },
+    {
+      "sentence": "Oral presentations are assessed on both content and delivery style.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Organizational culture has a significant impact on employee performance.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Our faculty includes five libraries in the university.",
@@ -434,6 +641,24 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0033-1.mp3?_=113"
     },
     {
+      "sentence": "Please hand in your assignments at the main office.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Practical experience is a vital part of the engineering course.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Professionals have developed methods for quantifying plant growth through numerical measurements.",
       "sources": [
         "Gurully"
@@ -441,6 +666,42 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0030.mp3?_=110"
+    },
+    {
+      "sentence": "Quiet study areas are located on the top floor.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Recent studies have expanded our knowledge of cell biology.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Regular exercise improves both physical health and mental well-being.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Regular exercise is essential for maintaining physical and mental health.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Regular exercise is key to maintaining physical and mental well-being.",
@@ -470,6 +731,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0032.mp3"
     },
     {
+      "sentence": "Scientists are discovering new links between genes and diseases.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Some old system features have been integrated into the new one.",
       "sources": [
         "Gurully"
@@ -479,6 +749,24 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0039.mp3"
     },
     {
+      "sentence": "Statistical results should be presented in a clear and concise manner.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Structural stability is a key concept in civil engineering.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "Student union members can significantly influence university policy changes.",
       "sources": [
         "Gurully"
@@ -486,6 +774,42 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0033-1.mp3"
+    },
+    {
+      "sentence": "Students are required to attend the safety training session.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Students are required to submit their assignments before the deadline.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Students are required to submit their research proposals by Friday.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "Students must attend the safety training before entering the lab.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "Students must submit assignments online through the university’s learning platform.",
@@ -504,6 +828,15 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0013.mp3?_=93"
+    },
+    {
+      "sentence": "Students should use academic journals for their research projects.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "That period is often hailed as a golden era in English literature.",
@@ -560,6 +893,24 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0030.mp3"
     },
     {
+      "sentence": "The course covers both theoretical and practical aspects of the subject.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The department has organized a trip to the national museum.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "The former lecturer often returns as a visitor to the campus.",
       "sources": [
         "Gurully"
@@ -567,6 +918,24 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0036.mp3?_=116"
+    },
+    {
+      "sentence": "The genetic code determines the characteristics of living organisms.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The history course will be assessed via three written assignments.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "The library is a quiet place to study, research, and find resources.",
@@ -605,6 +974,15 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0014.mp3"
     },
     {
+      "sentence": "The manager's role is to facilitate the team's progress.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "The meeting seemed minor, occurring in just a small room.",
       "sources": [
         "Gurully"
@@ -614,6 +992,33 @@ window.WFD_DATA = {
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0034.mp3"
     },
     {
+      "sentence": "The new timetable will be posted on the student website.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The professor will discuss the project details in the next lecture.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The research project involves a significant amount of fieldwork.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
       "sentence": "The seminar offers opportunities to exchange and discuss ideas with peers.",
       "sources": [
         "Gurully"
@@ -621,6 +1026,33 @@ window.WFD_DATA = {
       "sourceCount": 1,
       "priorityScore": 14,
       "audio": "https://www.gurully.com/blog/wp-content/uploads/2025/04/WFD_AC_0034.mp3?_=114"
+    },
+    {
+      "sentence": "The student welfare service is located in the main building.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The timetable for next semester will be available shortly.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
+    },
+    {
+      "sentence": "The university library contains a substantial collection of maps.",
+      "sources": [
+        "GoArno"
+      ],
+      "sourceCount": 1,
+      "priorityScore": 14,
+      "audio": ""
     },
     {
       "sentence": "The university official is ready to assist with your housing and transportation.",
@@ -1313,438 +1745,6 @@ window.WFD_DATA = {
       ],
       "sourceCount": 1,
       "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The reception staff can give advice about renting private accommodation.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The rising inflation rate indicates a decrease in demand for consumer products.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The scientists found that most of the studies today.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The site is designed to be highly interactive.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The speaker began by giving an outline of her presentation.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The summer course was cancelled due to insufficient enrollment.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The teaching staff are actively engaged in original research.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The theme of the course is to encourage students to develop their creativity.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The typical part of this course involves the study of society.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The university should introduce technology to support learning.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The university theatre group will be performing in the concert hall.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The visiting speaker used to be a lecturer in this department.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "The ways in which people communicate are constantly changing.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "There are more opportunities to receive the grants in most artistic fields.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "There is a clear need for further research in this field.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "There is a pharmacy on campus near the bookstore.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "There is no economic reason why public borrowing is necessarily bad.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "This book can be borrowed for up to 1 week.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "This course is integrated because it has several parts.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Those who are considering a career in marketing should attend the talk.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Too much information may be avoided by a good research design.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Travelling by boat on the river is not possible in winter.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Tutors should set a clear goal at the start of the class.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Type Content Words First.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Type-Then-Review Approach.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Undergraduates have a wide range of cultural modules to choose from.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Undergraduates may pursue their specific interests within certificate programs.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Understanding how to use the library will save you time.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Universities should invest in new technologies designed for learning.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "University fees are expected to increase next year.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "University graduates lose time finding jobs.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Urbanisation increases the costs for other communities.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Use Strategic Note-Taking.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "We can all meet at my office after the lecture.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "We support the research on problems related to tropical cyclone dynamics and forecasting.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "When parents talk to children, the tense is simplified.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "You are able to contact a number of research subjects.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "You can request library books by using the electronic catalogue.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "You need to hand in the essay next semester.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "You should submit your term papers to the general office.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "Your summary should be as clear and concise as possible.",
-      "sources": [
-        "LanguageAcademy"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 13,
-      "audio": ""
-    },
-    {
-      "sentence": "A balanced diet is essential for good health.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": "https://sumlingo.com/wp-content/uploads/2025/06/Audio39-1.mp3"
-    },
-    {
-      "sentence": "A valid student ID card is required for library access.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": "https://sumlingo.com/wp-content/uploads/2025/06/Audio13-1.mp3"
-    },
-    {
-      "sentence": "Advanced computing is changing the way we process data.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": "https://sumlingo.com/wp-content/uploads/2025/06/Audio29-1.mp3"
-    },
-    {
-      "sentence": "All students must attend the safety demonstration.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": "https://sumlingo.com/wp-content/uploads/2025/06/Audio11-1.mp3"
-    },
-    {
-      "sentence": "Always double-check your answers before submitting the test.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": ""
-    },
-    {
-      "sentence": "Are you ready to test your skills?",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
-      "audio": "https://sumlingo.com/wp-content/uploads/2025/06/Audio6-1.mp3"
-    },
-    {
-      "sentence": "As more students aim to study abroad, proving their English proficiency has become a crucial step in the application process.",
-      "sources": [
-        "Sumlingo"
-      ],
-      "sourceCount": 1,
-      "priorityScore": 12,
       "audio": ""
     }
   ]
